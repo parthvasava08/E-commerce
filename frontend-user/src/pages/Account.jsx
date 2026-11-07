@@ -144,7 +144,7 @@ function Account() {
             </div>
             <ChevronRight
               size={16}
-              className="text-gray-400 dark:text-[#7c8699] group-hover:text-[#4f8ef7] transition-colors"
+              className="text-gray-500 dark:text-[#7c8699] group-hover:text-[#4f8ef7] transition-colors"
             />
           </Link>
         ))}
