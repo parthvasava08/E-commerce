@@ -480,29 +480,30 @@ function Dashboard() {
                   />
                   <XAxis
                     dataKey="category"
-                    tick={{ fill: "7c8699", fontSize: 11 }}
+                    tick={{ fill: "#9aa2b1", fontSize: 11 }}
                     angle={-35}
                     textAnchor="end"
+                    interval={0}
                     axisLine={false}
                     tickLine={false}
                   />
                   <YAxis
-                    tick={{ fill: "7c8699", fontSize: 10 }}
+                    tick={{ fill: "#9aa2b1", fontSize: 11 }}
                     axisLine={false}
                     tickLine={false}
                     allowDecimals={false}
                   />
                   <Tooltip
+                    cursor={{ fill: "rgba(255, 255, 255, 0.05)" }}
                     contentStyle={{
                       backgroundColor: "#0b0e14",
                       border: "1px solid #1e2432",
                       borderRadius: 8,
-                      fontSize: 11,
+                      fontSize: 12,
                     }}
-                    formatter={(value) => [value, "Products"]}
-                    cursor={{ fill: "rgba(255, 255, 255, 0.04)" }}
                     labelStyle={{ color: "#9aa2b1" }}
                     itemStyle={{ color: "#e7e9ee" }}
+                    formatter={(value) => [value, "Products"]}
                   />
                   <Bar dataKey="products" radius={[4, 4, 0, 0]} maxBarSize={32}>
                     {stats.productsByCategoryChart.map((_, index) => (
