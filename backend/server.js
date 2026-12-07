@@ -49,8 +49,9 @@ app.use(
 );
 
 const allowedOrigins = [
-  "http://localhost:5173",
-  "http://localhost:5174",
+  ...(process.env.NODE_ENV === "production"
+    ? []
+    : ["http://localhost:5173", "http://localhost:5174"]),
   process.env.FRONTEND_URL,
   process.env.FRONTEND_USER_URL,
 ].filter(Boolean);
